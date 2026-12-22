@@ -253,7 +253,10 @@ function richText(text) {
 function renderSite() {
   // หน้า 1
   document.getElementById('world').style.setProperty('--bg-main', `url('static/${CONFIG.BG_MAIN}')`);
-  document.getElementById('hero-video').innerHTML = `<source src="static/${CONFIG.HERO_VIDEO}">`;
+  const hv = document.getElementById('hero-video');
+hv.src = `static/${CONFIG.HERO_VIDEO}`;
+hv.load();
+
   document.getElementById('hero-title').textContent = CONFIG.HERO_TITLE;
   document.getElementById('hero-subtitle').textContent = CONFIG.HERO_SUBTITLE;
 
