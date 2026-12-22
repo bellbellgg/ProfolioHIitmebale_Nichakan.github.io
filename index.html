@@ -12,8 +12,8 @@
 <div class="world" id="world">
   <!-- หน้า 1 : Hero -->
   <section class="snap" id="hero">
-    <video class="jv" id="vj1" src="static/journey1.mp4" autoplay loop muted playsinline></video>
-<video class="jv" id="vj2" src="static/journey2.mp4" muted playsinline preload="auto"></video>
+    <video id="hero-video" src="static/hero.mp4" autoplay loop muted playsinline></video>
+
 
     <div class="cap">
       <div>
@@ -31,12 +31,13 @@
     <div class="stage" id="about-stage" style="z-index:4"></div>
   </section>
 
-  <!-- หน้า 3 : วิดีโอเดินทาง -->
+    <!-- หน้า 3 : วิดีโอเดินทาง -->
   <section class="snap" id="menu">
-    <video class="jv" id="vj1" autoplay loop muted playsinline onerror="this.remove()"></video>
-    <video class="jv" id="vj2" muted playsinline preload="auto"></video>
+    <video class="jv" id="vj1" src="static/journey1.mp4" autoplay loop muted playsinline></video>
+    <video class="jv" id="vj2" src="static/journey2.mp4" muted playsinline preload="auto"></video>
     <button class="journey" id="journey" onclick="startJourney()"></button>
   </section>
+
 </div>
 
 <!-- หน้ากลุ่มดาว (เมนูหลัก) -->
