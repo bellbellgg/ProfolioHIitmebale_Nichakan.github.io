@@ -55,7 +55,7 @@ const CONFIG = {
       text1: "เป็นผลงานดิจิทัลที่วาดด้วยโปรแกรม Procreate บน iPad และโปรแกรม medibang paint pro บน PC",
       gallery: [
         "DGT/dg_01.jpg", "DGT/dg_02.PNG", "DGT/dg_03.jpg", "DGT/dg_04.jpg",
-        "DGT/dg_05.jpg", "DGT/dg_06.jpg", "DGT/dg_07.jpg", "DGT/dg_08.jpg", "DGT/dg_09.PNG"
+        "DGT/dg_05.jpg", "DGT/dg_06.jpg", "DGT/dg_07.jpg", "DGT/dg_08.jpg", "DGT/dg_09.png"
       ],
       head2: "งานดออกแบบ Character Design",
       title2: "Kitsy Ghost",
@@ -136,8 +136,8 @@ const CONFIG = {
         { type: "image", file: "3d/mk/p1_r1.png", box: [336, 100, 74, 52] },
         { type: "image", file: "3d/mk/p1_r2.png", box: [336, 158, 74, 48] },
         { type: "image", file: "3d/mk/p1_r3.png", box: [336, 212, 74, 62] },
-        { type: "image", file: "3d/mk/p1_b1.png", box: [172, 244, 78, 74] },
-        { type: "image", file: "3d/mk/p1_b2.png", box: [254, 244, 76, 74] },
+        { type: "image", file: "3d/mk/p1_b1.PNG", box: [172, 244, 78, 74] },
+        { type: "image", file: "3d/mk/p1_b2.PNG", box: [254, 244, 76, 74] },
         { type: "video", file: "3d/game1/Video Project 14.mp4", box: [66, 370, 354, 148] },
         { type: "head", box: [16, 536, 166, 40], text: "3 D game" },
         { type: "text", box: [16, 594, 162, 92], text: "เกม จะให้ผู้เล่นที่รับบทเป็น “เด็กดื้อยา” ผู้เล่นจะต้องไขปริศนาต่างๆ เช่น หากุญแจมาเปิดกล่องแล้วในกล่องก็มีของมาไขปริศนาเพิ่มอีกเพื่อที่ผู้เล่นจะออกจากที่นี้ \n3 D game" },
@@ -253,7 +253,10 @@ function richText(text) {
 function renderSite() {
   // หน้า 1
   document.getElementById('world').style.setProperty('--bg-main', `url('static/${CONFIG.BG_MAIN}')`);
-  document.getElementById('hero-video').innerHTML = `<source src="static/${CONFIG.HERO_VIDEO}">`;
+  const hv = document.getElementById('hero-video');
+hv.src = `static/${CONFIG.HERO_VIDEO}`;
+hv.load();
+
   document.getElementById('hero-title').textContent = CONFIG.HERO_TITLE;
   document.getElementById('hero-subtitle').textContent = CONFIG.HERO_SUBTITLE;
 
