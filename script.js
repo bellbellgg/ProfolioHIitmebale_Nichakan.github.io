@@ -54,7 +54,7 @@ const CONFIG = {
       head1: "art style",
       text1: "เป็นผลงานดิจิทัลที่วาดด้วยโปรแกรม Procreate บน iPad และโปรแกรม medibang paint pro บน PC",
       gallery: [
-        "DGT/dg_01.jpg", "DGT/dg_02.PNG", "DGT/dg_03.jpg", "DGT/dg_04.jpg",
+        "DGT/dg_01.jpg", "DGT/dg_02.png", "DGT/dg_03.jpg", "DGT/dg_04.jpg",
         "DGT/dg_05.jpg", "DGT/dg_06.jpg", "DGT/dg_07.jpg", "DGT/dg_08.jpg", "DGT/dg_09.png"
       ],
       head2: "งานดออกแบบ Character Design",
