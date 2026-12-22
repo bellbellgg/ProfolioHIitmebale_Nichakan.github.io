@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="world" id="world">
+  <!-- หน้า 1 : Hero -->
+  <section class="snap" id="hero">
+    <video id="hero-video" autoplay loop muted playsinline onerror="this.remove()"></video>
+    <div class="cap">
+      <div>
+        <h1 id="hero-title"></h1>
+        <p id="hero-subtitle"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- หน้า 2 : บัตรประจำตัว -->
+  <section class="snap" id="about">
+    <div class="stage" style="z-index:1">
+      <img class="aboutback" id="about-back" src="static/about_back.png" alt="">
+    </div>
+    <div class="stage" id="about-stage" style="z-index:4"></div>
+  </section>
+
+  <!-- หน้า 3 : วิดีโอเดินทาง -->
+  <section class="snap" id="menu">
+    <video class="jv" id="vj1" autoplay loop muted playsinline onerror="this.remove()"></video>
+    <video class="jv" id="vj2" muted playsinline preload="auto"></video>
+    <button class="journey" id="journey" onclick="startJourney()"></button>
+  </section>
+</div>
+
+<!-- หน้ากลุ่มดาว (เมนูหลัก) -->
+<div id="stars">
+  <div class="map" id="stars-map">
+    <svg class="lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+      <line x1="22" y1="38" x2="50" y2="46"/><line x1="40" y1="76" x2="50" y2="46"/>
+      <line x1="73" y1="18" x2="50" y2="46"/><line x1="85" y1="50" x2="50" y2="46"/>
+      <line x1="22" y1="38" x2="40" y2="76"/><line x1="73" y1="18" x2="85" y2="50"/>
+    </svg>
+    <span class="hub"></span>
+  </div>
+</div>
+
+<!-- หน้าย่อย : ผลงาน -->
+<div class="view" id="v-works">
+  <button class="back" onclick="closeView()">กลับเมนู</button>
+  <nav class="tabs" id="works-tabs"></nav>
+  <div id="works-cats"></div>
+  <div class="snd-guide" id="snd-guide" aria-label="คำแนะนำการเปิดปิดเสียงวิดีโอ">
+    <div class="sg-txt">
+      <div class="sg-row"><span class="sg-ico">🔊</span><span><b>กดตัววิดีโอ</b> เพื่อเปิดเสียง</span></div>
+      <div class="sg-row"><span class="sg-ico">🔇</span><span><b>กดอีกครั้ง</b> เพื่อปิดเสียง</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- หน้าย่อย : กิจกรรม -->
+<div class="view" id="v-activities">
+  <button class="back" onclick="closeView()">กลับเมนู</button>
+  <button class="arrow l" onclick="go(-1)" aria-label="ก่อนหน้า">‹</button>
+  <button class="arrow r" onclick="go(1)" aria-label="ถัดไป">›</button>
+  <div class="slides" id="slides"></div>
+</div>
+
+<!-- หน้าย่อย : ความสามารถ -->
+<div class="view" id="v-skills">
+  <button class="back" onclick="closeView()">กลับเมนู</button>
+  <div class="in">
+    <h2 id="skills-title"></h2><br>
+    <div id="skills-list"></div>
+  </div>
+</div>
+
+<!-- หน้าย่อย : ช่องทางติดต่อ -->
+<div class="view" id="v-contacts">
+  <button class="back" onclick="closeView()">กลับเมนู</button>
+  <div class="ct" id="contacts-box"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
